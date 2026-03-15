@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Institute of Digital Risk</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+line-height:1.6;
+color:#222;
+}
+
+header{
+position:sticky;
+top:0;
+background:#fff;
+border-bottom:1px solid #eee;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+}
+
+.logo{
+font-weight:600;
+font-size:20px;
+color:#ff6a00;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+nav a:hover{
+color:#ff6a00;
+}
+
+.hero{
+background:#111;
+color:#fff;
+padding:120px 8%;
+text-align:center;
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+margin-bottom:30px;
+font-size:18px;
+}
+
+.btn{
+background:#ff6a00;
+color:white;
+padding:12px 25px;
+border:none;
+border-radius:4px;
+cursor:pointer;
+text-decoration:none;
+}
+
+.btn:hover{
+background:#e05c00;
+}
+
+section{
+padding:80px 8%;
+}
+
+.section-title{
+font-size:30px;
+margin-bottom:20px;
+}
+
+.about p{
+max-width:800px;
+margin-bottom:15px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.card{
+padding:25px;
+border:1px solid #eee;
+border-radius:8px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+border-color:#ff6a00;
+}
+
+.community{
+background:#f7f7f7;
+}
+
+.contact form{
+max-width:500px;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,textarea{
+padding:12px;
+border:1px solid #ccc;
+border-radius:4px;
+}
+
+button{
+padding:12px;
+background:#ff6a00;
+border:none;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+background:#e05c00;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#111;
+color:white;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:32px;
+}
+
+nav ul{
+gap:15px;
+font-size:14px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<nav>
+
+<div class="logo">
+
+<svg width="160" height="45" viewBox="0 0 420 120" xmlns="http://www.w3.org/2000/svg">
+
+<!-- Cube Icon -->
+<rect x="10" y="20" width="60" height="60" fill="none" stroke="#ff6a00" stroke-width="6"/>
+<line x1="10" y1="50" x2="70" y2="50" stroke="#ff6a00" stroke-width="4"/>
+<line x1="40" y1="20" x2="40" y2="80" stroke="#ff6a00" stroke-width="4"/>
+
+<!-- Text -->
+<text x="90" y="50" font-family="Inter, Arial" font-size="26" fill="#000" font-weight="600">
+IDR
+</text>
+
+<text x="90" y="80" font-family="Inter, Arial" font-size="16" fill="#ff6a00">
+Institute of Digital Risk
+</text>
+
+</svg>
+
+</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Model</a></li>
+<li><a href="#community">Community</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+
+<main>
+
+<section class="hero">
+
+<h1>Advancing the Future of Digital Risk</h1>
+
+<p>
+The Institute of Digital Risk trains and deploys digital risk professionals through
+industry collaboration, academic partnerships and real-world technology projects.
+</p>
+
+<a href="#services" class="btn">Explore Programs</a>
+
+</section>
+
+
+
+<section id="about" class="about">
+
+<h2 class="section-title">About IDR</h2>
+
+<p>
+The Institute of Digital Risk (IDR) is an industry-led training and deployment institute
+focused on preparing professionals for roles in digital, cyber and technology risk
+within regulated and high-consequence environments.
+</p>
+
+<p>
+IDR bridges academic insight with real-world practice through collaboration with
+leading universities and industry partners. The institute combines research,
+hands-on training and live project deployment to develop the next generation
+of digital risk practitioners.
+</p>
+
+</section>
+
+
+
+<section id="services">
+
+<h2 class="section-title">Our Model</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Academy</h3>
+<p>
+Bootcamps and professional training programs designed to equip students and
+early-career professionals with practical cyber, AI and digital risk skills.
+</p>
+</div>
+
+<div class="card">
+<h3>Innovation & Incubation</h3>
+<p>
+Developing new frameworks, governance models and intellectual property in areas
+such as AI governance, cyber resilience and digital risk strategy.
+</p>
+</div>
+
+<div class="card">
+<h3>Advisory Services</h3>
+<p>
+Supporting organisations in implementing leading frameworks such as
+NIST, ISO 27001 and NIS2 through advisory, capability building and
+deployment of trained practitioners.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="community" class="community">
+
+<h2 class="section-title">Community</h2>
+
+<p>
+IDR serves a growing community of students, graduates, early-career professionals
+and experienced practitioners seeking to develop expertise in digital risk,
+cybersecurity and technology governance.
+</p>
+
+<p>
+Our programs particularly support professionals in sectors such as financial
+services, technology, government and critical infrastructure where managing
+digital and cyber risk is essential.
+</p>
+
+</section>
+
+
+
+<section id="contact" class="contact">
+
+<h2 class="section-title">Register Interest</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button type="submit">Submit</button>
+
+</form>
+
+</section>
+
+
+</main>
+
+
+<footer>
+
+<p>© 2026 Institute of Digital Risk</p>
+
+</footer>
+
+
+<script>
+
+document.querySelectorAll('nav a').forEach(anchor => {
+anchor.addEventListener('click', function(e) {
+e.preventDefault();
+document.querySelector(this.getAttribute('href')).scrollIntoView({
+behavior: 'smooth'
+});
+});
+});
+
+</script>
+
+
+</body>
+</html>
